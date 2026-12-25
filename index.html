@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick a game</title>
+  <meta name="description" content="Free two-player browser games. Send a friend the link and play.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: dark; --ink: #f4f1e6; --dim: #b4bcc4; --accent: #ffe45c; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; padding: clamp(24px, 6vw, 80px); background: #12161f; color: var(--ink); font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 1120px; margin: 0 auto; }
+    h1 { margin: 0; font-size: clamp(36px, 6vw, 60px); line-height: 1.05; letter-spacing: -1.5px; }
+    header p { margin: 12px 0 40px; color: var(--dim); font-size: 18px; }
+    ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
+    a { display: block; height: 100%; overflow: hidden; border-radius: 10px; background: #1d2430; color: inherit; text-decoration: none; outline: 3px solid transparent; outline-offset: 3px; transition: outline-color .12s; }
+    a:hover, a:focus-visible { outline-color: var(--accent); }
+    svg { display: block; width: 100%; height: auto; }
+    .text { padding: 20px 24px 24px; }
+    h2 { margin: 0; font-size: 26px; line-height: 1.2; }
+    .text p { margin: 8px 0 0; color: var(--dim); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Pick a game</h1>
+      <p>For two players online. One hosts, the other joins with a link.</p>
+    </header>
+
+    <!-- A new game: copy one <li>, change the link, the drawing and the text. -->
+    <ul>
+      <li>
+        <a href="/loopnchop/">
+          <svg viewBox="0 0 480 260" aria-hidden="true">
+            <path fill="#a33d30" d="M0 0h480v260H0z"/>
+            <path fill="#17324a" d="M0 0h480v44H0z"/>
+            <path fill="#7a2c23" d="M108 214h284l12 46H96z"/>
+            <path fill="#14607a" stroke="#f3f1e8" stroke-width="3" d="M172 74h136l78 140H94z"/>
+            <path stroke="#f3f1e8" stroke-width="1.5" d="M240 74v140"/>
+            <path fill="#0c141e" fill-opacity=".45" d="M134 106h212v22H134z"/>
+            <path stroke="#f7f6ef" stroke-width="4" d="M132 106h216"/>
+            <path fill="none" stroke="#ff8a3d" stroke-width="7" stroke-linecap="round" stroke-opacity=".75" d="M214 88q30-44 66 42"/>
+            <circle cx="284" cy="140" r="9" fill="#fffdf4"/>
+            <path stroke="#b98a55" stroke-width="13" stroke-linecap="round" d="M352 236l18 30"/>
+            <circle cx="332" cy="204" r="35" fill="#c8262c"/>
+            <circle cx="332" cy="204" r="30" fill="#e0383c"/>
+          </svg>
+          <div class="text">
+            <h2>Loop &amp; Chop</h2>
+            <p>Table tennis with real spin. Load topspin or backspin, aim, and time your swing.</p>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="/crater-crew/">
+          <svg viewBox="0 0 480 260" aria-hidden="true">
+            <path fill="#a9b8b0" d="M0 0h480v260H0z"/>
+            <path fill="#d8cfa4" d="M0 92h480v60H0z"/>
+            <path fill="#5f7539" d="M0 128q120-46 250-10t230-12v154H0z"/>
+            <path fill="#4d6130" d="M0 176q150-40 480 6v78H0z"/>
+            <ellipse cx="392" cy="222" rx="58" ry="14" fill="#3a3220"/>
+            <ellipse cx="392" cy="218" rx="46" ry="9" fill="#241f14"/>
+            <path stroke="#2b331f" stroke-width="11" stroke-linecap="round" d="M226 128l106-30"/>
+            <path fill="#3b4c2a" d="M142 122q4-22 28-22h44q22 0 28 26v18H142z"/>
+            <path fill="#46592f" d="M92 144h208l22 26-14 18H96l-16-20z"/>
+            <rect x="84" y="176" width="232" height="38" rx="19" fill="#22271a"/>
+            <g fill="#5b6547"><circle cx="106" cy="195" r="12"/><circle cx="144" cy="195" r="12"/><circle cx="182" cy="195" r="12"/><circle cx="220" cy="195" r="12"/><circle cx="258" cy="195" r="12"/><circle cx="294" cy="195" r="12"/></g>
+            <circle cx="362" cy="89" r="15" fill="#ff9a4d"/>
+            <circle cx="366" cy="88" r="8" fill="#ffe9a8"/>
+          </svg>
+          <div class="text">
+            <h2>Crater Crew</h2>
+            <p>Duels in tanks or fast cars. Bounce shots off walls and grab airstrikes.</p>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
